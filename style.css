@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+.text-blue{
+    color: blue;
+}
+.text-red{
+    color: red;
+}
+.text-white{
+    color: white;
+}
+.text-orange{
+    color: orangered;
+    text-decoration: underline;
+}
+header{
+    padding: 10px;
+    
+    text-align: center;
+    /* display: flex; */
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    padding:10px ;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover{
+    color: orangered;
+    transition: 0.5s;
+    font-weight: bold;
+    text-decoration: underline;
+}
+nav ul li a.active {
+    color: orangered;
+    font-weight: bold;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+ .content{
+    padding-top: 80px;
+    height: 60vh;
+    background: url("img/18.\ Koenigsegg\ Jesko.jpeg") no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    text-align: center;
+     /* Adjust blur as needed */
+    /* opacity: 0.5; */
+}
+
+.our-service{
+    text-align: center;
+    padding: 20px;
+    
+}
+.our-service .row{
+     display: flex;
+     justify-content: center;
+}
+.our-service .col-4{
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.about{
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.contact{
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: black;
+}
